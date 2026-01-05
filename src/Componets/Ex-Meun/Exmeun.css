@@ -1,0 +1,49 @@
+.Exmeun{
+    display: flex;
+    gap:20px;
+    flex-direction: column;
+}
+.Exmeun h1{
+    color:#262626;
+    font-weight: 500;
+}
+.EXmeun-text{
+    max-width:60%;
+    columns: #808080;
+}
+.Exmeunlist{
+    display: flex;
+    align-items: center;
+    gap:30px;
+    justify-content: space-between;
+    text-align: center;
+    margin: 20px 0px;
+    overflow-x:scroll;
+}
+.Exmeunlist::-webkit-scrollbar{
+    display: none;
+}
+.EXmeun-item img{
+    width:7.5vw;
+    min-width: 80px;
+
+    border-radius: 50%;
+    transition: 0.2s;
+
+}
+.EXmeun-item p{
+    margin-top: 10px;
+    color:#747474;
+    font-size:max(1.4vw,16px);
+    cursor: pointer;
+}
+.Exmeun hr{
+    margin: 10px 0px;
+    height: 2px;
+    background-color: #e2e2e2;
+    border: none;
+}
+.EXmeun-item .active{
+    border: 4px solid tomato;
+    padding: 2px;
+}

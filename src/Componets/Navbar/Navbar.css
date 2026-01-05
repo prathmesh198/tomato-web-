@@ -1,0 +1,99 @@
+.Navbar{
+    padding:20px 0px;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.Navbar .logo{
+    width:150px
+
+}
+.navbarmeun{
+    display:flex;
+    list-style: none;
+    gap:30px;
+   color:#49557e;
+   font-size: 18px;
+}
+.right{
+    display: flex;
+    align-items: center;
+    gap:40px;
+
+}
+.Navbar button{
+    background: transparent;
+    font-size: 16px;
+    color:#49557e;
+    border: 1px solid tomato;
+  padding: 10px 36px;
+  border-radius: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.Navbar button:hover{
+    background: #fff4f2;
+   
+}
+.Navbar .active{
+    padding-bottom: 2px;
+    border-bottom: 2px solid #49557e;
+}
+.Navbaar .li{
+    cursor: pointer;
+}
+.search-bar{
+    position: relative;
+}
+.search-bar .dot{
+    position: absolute;
+    min-width:10px ;
+    min-height: 10px;
+    background-color: tomato;
+    border-radius: 5px;
+    top:-8px;
+    right:-8px;
+}
+@media (max-width:1050px) {
+    .Navbar .logo{
+       width:140px;
+    }
+    .navbarmeun{
+        gap:20px;
+        font-size: 17px;
+    }
+    .right{
+        gap:20px;
+    }
+    .rigth img{
+        width:25px;
+    }
+    .rigth button{
+        padding:8px 30px;
+    }
+}
+@media (max-width:900px) {
+    .Navbar .logo{
+       width:120px;
+    }
+    .navbarmeun{
+        gap:15px;
+        font-size: 16px;
+    }
+    .right{
+        gap:20px;
+    }
+    .rigth img{
+        width:20px;
+    }
+    .rigth button{
+        padding:8px 20px;
+        font-size:15px;
+    }
+}
+@media (max-width:750px) {
+  
+    .navbarmeun{
+       display: none;
+    }
+}
